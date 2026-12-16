@@ -1,0 +1,938 @@
+fileFormatVersion: 2
+guid: 23d50dfad8b607f4d942115e243b3079
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1038146300152237913
+    second: Lobi_Tulisan_0
+  - first:
+      213: 261470186372817785
+    second: Lobi_Tulisan_1
+  - first:
+      213: -2503991200771751616
+    second: Lobi_Tulisan_2
+  - first:
+      213: -1400618978121614241
+    second: Lobi_Tulisan_3
+  - first:
+      213: 7783901885974608623
+    second: Lobi_Tulisan_4
+  - first:
+      213: -2062864566061886719
+    second: Lobi_Tulisan_5
+  - first:
+      213: -3758130189760215776
+    second: Lobi_Tulisan_6
+  - first:
+      213: 7135111364275435054
+    second: Lobi_Tulisan_7
+  - first:
+      213: 7535241921752940390
+    second: Lobi_Tulisan_8
+  - first:
+      213: -1556132899583521671
+    second: Lobi_Tulisan_9
+  - first:
+      213: -3092187924882088445
+    second: Lobi_Tulisan_10
+  - first:
+      213: -2074398562188725199
+    second: Lobi_Tulisan_11
+  - first:
+      213: -8812285724625034861
+    second: Lobi_Tulisan_12
+  - first:
+      213: 7497915949372794440
+    second: Lobi_Tulisan_13
+  - first:
+      213: 4995614079130498161
+    second: Lobi_Tulisan_14
+  - first:
+      213: -3800937299343953613
+    second: Lobi_Tulisan_15
+  - first:
+      213: -2901818355249752555
+    second: Lobi_Tulisan_16
+  - first:
+      213: -2078285328300009801
+    second: Lobi_Tulisan_17
+  - first:
+      213: -5776487764481203201
+    second: Lobi_Tulisan_18
+  - first:
+      213: 311273053290347699
+    second: Lobi_Tulisan_19
+  - first:
+      213: -4473628822797092830
+    second: Lobi_Tulisan_20
+  - first:
+      213: 8355617906471979687
+    second: Lobi_Tulisan_21
+  - first:
+      213: 2432166151527538191
+    second: Lobi_Tulisan_22
+  - first:
+      213: 4905005121115036436
+    second: Lobi_Tulisan_23
+  - first:
+      213: 4748822932102339331
+    second: Lobi_Tulisan_24
+  - first:
+      213: 1679503973353455272
+    second: Lobi_Tulisan_25
+  - first:
+      213: -5703285660276165368
+    second: Lobi_Tulisan_26
+  - first:
+      213: 4264688107096312088
+    second: Lobi_Tulisan_27
+  - first:
+      213: 7371404798540740789
+    second: Lobi_Tulisan_28
+  - first:
+      213: -2974756349548724754
+    second: Lobi_Tulisan_29
+  - first:
+      213: 6622024224699326005
+    second: Lobi_Tulisan_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 1
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 2
+    aniso: 1
+    mipBias: -0.4
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lobi_Tulisan_0
+      rect:
+        serializedVersion: 2
+        x: 1421
+        y: 572
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a03a8ab073c791f0800000000000000
+      internalID: -1038146300152237913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobi_Tulisan_1
+      rect:
+        serializedVersion: 2
+        x: 1494
+        y: 567
+        width: 48
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9736b1acfbde0a300800000000000000
+      internalID: 261470186372817785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobi_Tulisan_2
+      rect:
+        serializedVersion: 2
+        x: 1541
+        y: 563
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 041cb450549004dd0800000000000000
+      internalID: -2503991200771751616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobi_Tulisan_3
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 563
+        width: 15
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5cf36fc570009ce0800000000000000
+      internalID: -1400618978121614241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobi_Tulisan_4
+      rect:
+        serializedVersion: 2
+        x: 1572
+        y: 592
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fea72004689f50c60800000000000000
+      internalID: 7783901885974608623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobi_Tulisan_5
+      rect:
+        serializedVersion: 2
+        x: 1585
+        y: 560
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10314205b9b3f53e0800000000000000
+      internalID: -2062864566061886719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobi_Tulisan_6
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 480
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 025cbabf08078dbc0800000000000000
+      internalID: -3758130189760215776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobi_Tulisan_7
+      rect:
+        serializedVersion: 2
+        x: 1485
+        y: 478
+        width: 32
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e267d7c7bf1050360800000000000000
+      internalID: 7135111364275435054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobi_Tulisan_8
+      rect:
+        serializedVersion: 2
+        x: 1515
+        y: 474
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f37baba9e829860800000000000000
+      internalID: 7535241921752940390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobi_Tulisan_9
+      rect:
+        serializedVersion: 2
+        x: 1541
+        y: 471
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97c86016f51876ae0800000000000000
+      internalID: -1556132899583521671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobi_Tulisan_10
+      rect:
+        serializedVersion: 2
+        x: 1571
+        y: 460
+        width: 28
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30e96a627775615d0800000000000000
+      internalID: -3092187924882088445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobi_Tulisan_11
+      rect:
+        serializedVersion: 2
+        x: 1597
+        y: 466
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 134f8229f714633e0800000000000000
+      internalID: -2074398562188725199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobi_Tulisan_12
+      rect:
+        serializedVersion: 2
+        x: 1627
+        y: 462
+        width: 49
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 391aa7ca2d874b580800000000000000
+      internalID: -8812285724625034861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobi_Tulisan_13
+      rect:
+        serializedVersion: 2
+        x: 1676
+        y: 461
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 846e91e84d2fd0860800000000000000
+      internalID: 7497915949372794440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobi_Tulisan_14
+      rect:
+        serializedVersion: 2
+        x: 1696
+        y: 458
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 174738d798cf35540800000000000000
+      internalID: 4995614079130498161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobi_Tulisan_15
+      rect:
+        serializedVersion: 2
+        x: 1725
+        y: 455
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 331321b1aab504bc0800000000000000
+      internalID: -3800937299343953613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobi_Tulisan_16
+      rect:
+        serializedVersion: 2
+        x: 1405
+        y: 389
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51651a4949baab7d0800000000000000
+      internalID: -2901818355249752555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobi_Tulisan_17
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 385
+        width: 36
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b695c051827823e0800000000000000
+      internalID: -2078285328300009801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobi_Tulisan_18
+      rect:
+        serializedVersion: 2
+        x: 1511
+        y: 383
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff325bcbbfac5dfa0800000000000000
+      internalID: -5776487764481203201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobi_Tulisan_19
+      rect:
+        serializedVersion: 2
+        x: 1532
+        y: 381
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bcb589513dd15400800000000000000
+      internalID: 311273053290347699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobi_Tulisan_20
+      rect:
+        serializedVersion: 2
+        x: 1558
+        y: 377
+        width: 31
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 228fa38b94a7ae1c0800000000000000
+      internalID: -4473628822797092830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobi_Tulisan_21
+      rect:
+        serializedVersion: 2
+        x: 1588
+        y: 376
+        width: 16
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7aac72a473e15f370800000000000000
+      internalID: 8355617906471979687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobi_Tulisan_22
+      rect:
+        serializedVersion: 2
+        x: 1591
+        y: 406
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0e17888a3ac0c120800000000000000
+      internalID: 2432166151527538191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobi_Tulisan_23
+      rect:
+        serializedVersion: 2
+        x: 1604
+        y: 375
+        width: 22
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41b98897b24121440800000000000000
+      internalID: 4905005121115036436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobi_Tulisan_24
+      rect:
+        serializedVersion: 2
+        x: 1397
+        y: 297
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30b5031eb4537e140800000000000000
+      internalID: 4748822932102339331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobi_Tulisan_25
+      rect:
+        serializedVersion: 2
+        x: 1469
+        y: 293
+        width: 36
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aef69227fbce4710800000000000000
+      internalID: 1679503973353455272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobi_Tulisan_26
+      rect:
+        serializedVersion: 2
+        x: 1503
+        y: 291
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 805f8a6c8ebd9d0b0800000000000000
+      internalID: -5703285660276165368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobi_Tulisan_27
+      rect:
+        serializedVersion: 2
+        x: 1529
+        y: 290
+        width: 16
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8190f45fc373f2b30800000000000000
+      internalID: 4264688107096312088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobi_Tulisan_28
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 286
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b871a0eb9d7c4660800000000000000
+      internalID: 7371404798540740789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobi_Tulisan_29
+      rect:
+        serializedVersion: 2
+        x: 1572
+        y: 284
+        width: 29
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eed7fcb6cda87b6d0800000000000000
+      internalID: -2974756349548724754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lobi_Tulisan_30
+      rect:
+        serializedVersion: 2
+        x: 1601
+        y: 283
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53e1c3782f726eb50800000000000000
+      internalID: 6622024224699326005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lobi_Tulisan_0: -1038146300152237913
+      Lobi_Tulisan_1: 261470186372817785
+      Lobi_Tulisan_10: -3092187924882088445
+      Lobi_Tulisan_11: -2074398562188725199
+      Lobi_Tulisan_12: -8812285724625034861
+      Lobi_Tulisan_13: 7497915949372794440
+      Lobi_Tulisan_14: 4995614079130498161
+      Lobi_Tulisan_15: -3800937299343953613
+      Lobi_Tulisan_16: -2901818355249752555
+      Lobi_Tulisan_17: -2078285328300009801
+      Lobi_Tulisan_18: -5776487764481203201
+      Lobi_Tulisan_19: 311273053290347699
+      Lobi_Tulisan_2: -2503991200771751616
+      Lobi_Tulisan_20: -4473628822797092830
+      Lobi_Tulisan_21: 8355617906471979687
+      Lobi_Tulisan_22: 2432166151527538191
+      Lobi_Tulisan_23: 4905005121115036436
+      Lobi_Tulisan_24: 4748822932102339331
+      Lobi_Tulisan_25: 1679503973353455272
+      Lobi_Tulisan_26: -5703285660276165368
+      Lobi_Tulisan_27: 4264688107096312088
+      Lobi_Tulisan_28: 7371404798540740789
+      Lobi_Tulisan_29: -2974756349548724754
+      Lobi_Tulisan_3: -1400618978121614241
+      Lobi_Tulisan_30: 6622024224699326005
+      Lobi_Tulisan_4: 7783901885974608623
+      Lobi_Tulisan_5: -2062864566061886719
+      Lobi_Tulisan_6: -3758130189760215776
+      Lobi_Tulisan_7: 7135111364275435054
+      Lobi_Tulisan_8: 7535241921752940390
+      Lobi_Tulisan_9: -1556132899583521671
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

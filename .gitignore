@@ -1,0 +1,23 @@
+# Folder buatan Unity (dibuat ulang otomatis)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emory[Cc]aptures/
+
+# Hasil build dan bahan pengumpulan
+/Build_WebGL/
+/[Bb]uild/
+/[Bb]uilds/
+/Desain/
+
+# File editor
+/.vs/
+/.vscode/
+/.idea/
+/.claude/
+*.csproj
+*.sln
+*.slnx
+*.user
